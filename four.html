@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your plan | Core Gym</title>
+    <meta name="description" content="Your Core Gym training plan: warm-up, cardio, pull-ups and workouts for every muscle group.">
+    <link rel="icon" href="images/logo-icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="wrap">
+            <a class="brand" href="four.html"><img src="images/logo-icon.png" alt=""><span>Core Gym</span></a>
+            <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+            <nav class="menu" id="menu">
+                <a href="four.html" aria-current="page">Home</a>
+                <a href="about.html">About</a>
+                <a href="ourgym.html">Our gym</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="plan-hero">
+            <div class="bigword" aria-hidden="true">CORE</div>
+            <div class="wrap">
+                <div class="plan-text">
+                    <h1 id="plan-title">Beginner plan</h1>
+                    <p class="lead"><span class="plan-for" id="plan-for">Training for men.</span> Start with the basics, then pick a muscle group and follow the sets for your level.</p>
+                    <div class="btn-row">
+                        <a class="btn" href="#workouts">See workouts</a>
+                        <a class="btn plain" href="second.html">Change plan</a>
+                    </div>
+                </div>
+                <img class="athlete" id="athlete" src="images/man.webp" alt="Man flexing his arms" width="819" height="1100">
+            </div>
+        </section>
+
+        <section class="section" id="basics">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>The basics</h2>
+                    <p>Every session should cover these. Get them right and the workouts below will feel easier and keep you injury free.</p>
+                </div>
+
+                <div class="basics-body">
+                    <figure>
+                        <img src="images/cardio.jpg" alt="Man working out with battle ropes" width="826" height="551" loading="lazy">
+                    </figure>
+
+                    <div>
+                        <article class="basic">
+                            <h3>Warm-up</h3>
+                            <p>A proper warm-up gets more out of your workout and lowers the risk of injury. Start with light cardio to raise your heart rate and body temperature, then do mobility exercises to loosen your joints and reduce stiffness.</p>
+                        </article>
+                        <article class="basic">
+                            <h3>Cardio</h3>
+                            <p>Running, cycling, rowing or swimming raise your heart rate, which strengthens your heart and lungs, improves circulation and burns calories. Mix different types of cardio to keep it interesting and work different muscle groups.</p>
+                        </article>
+                        <article class="basic">
+                            <h3>Fitness</h3>
+                            <p>Fitness is more than strength. Strength training, cardio and flexibility work together to build muscle, improve endurance and help your body move well every day.</p>
+                        </article>
+                        <article class="basic">
+                            <h3>Muscle building</h3>
+                            <p>Muscle grows from resistance training, good food and enough rest. Focus on compound lifts like squats, deadlifts and bench press, add a little weight or a few reps over time, eat enough protein and give each muscle time to recover.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section pullups" id="pullups">
+            <div class="wrap">
+                <div>
+                    <h2>Pull-ups</h2>
+                    <p>Pull-ups build your back, shoulders and arms with nothing but a bar. Holding your body steady through each rep also works your core and improves your posture and grip.</p>
+                    <p>Works your lats, biceps, traps, rhomboids and core.</p>
+                    <p><strong>Can't do one yet?</strong> Start with negatives: step up so your chin is over the bar, then lower yourself as slowly as you can. The assisted pull-up machine works too.</p>
+                </div>
+                <div>
+                    <h3 class="how-to-title">How to do one</h3>
+                    <ol class="how-to">
+                        <li>Grab the bar with an overhand grip, hands a little wider than your shoulders.</li>
+                        <li>Hang with straight arms and pull your shoulders down and back.</li>
+                        <li>Pull until your chin clears the bar.</li>
+                        <li>Lower yourself slowly until your arms are straight again.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="workouts">
+            <div class="wrap">
+                <div class="section-head">
+                    <h2>Workouts</h2>
+                    <p>Pick a muscle group. Sets, reps and rest change with your level, so switch it any time as you get stronger.</p>
+                </div>
+
+                <div class="workout-tools">
+                    <fieldset class="level-switch">
+                        <legend>Your level</legend>
+                        <input type="radio" name="level" id="lv-b" value="beginner" checked>
+                        <label for="lv-b">Beginner</label>
+                        <input type="radio" name="level" id="lv-i" value="intermediate">
+                        <label for="lv-i">Intermediate</label>
+                        <input type="radio" name="level" id="lv-a" value="advanced">
+                        <label for="lv-a">Advanced</label>
+                    </fieldset>
+                </div>
+
+                <div class="tabs" role="tablist" aria-label="Muscle groups">
+                    <button role="tab" id="tab-biceps" aria-controls="biceps" aria-selected="true">Biceps</button>
+                    <button role="tab" id="tab-triceps" aria-controls="triceps" aria-selected="false" tabindex="-1">Triceps</button>
+                    <button role="tab" id="tab-chest" aria-controls="chest" aria-selected="false" tabindex="-1">Chest</button>
+                    <button role="tab" id="tab-abs" aria-controls="abs" aria-selected="false" tabindex="-1">Abs</button>
+                    <button role="tab" id="tab-lats" aria-controls="lats" aria-selected="false" tabindex="-1">Lats</button>
+                </div>
+
+                <div class="panel" role="tabpanel" id="biceps" aria-labelledby="tab-biceps">
+                    <table class="sets">
+                        <thead>
+                            <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Dumbbell curl</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Hammer curl</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Barbell curl</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                        </tbody>
+                    </table>
+                    <aside class="tip">
+                        <video src="images/curl.mp4" poster="images/curl.jpg" autoplay muted loop playsinline aria-label="Dumbbell curl demo"></video>
+                        <h3>Coach's tip</h3>
+                        <p>Keep your elbows pinned to your sides. If you have to swing your body to lift it, the weight is too heavy.</p>
+                    </aside>
+                </div>
+
+                <div class="panel" role="tabpanel" id="triceps" aria-labelledby="tab-triceps" hidden>
+                    <table class="sets">
+                        <thead>
+                            <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Rope pushdown</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Overhead dumbbell extension</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Bench dips</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="10/12/15">10</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                        </tbody>
+                    </table>
+                    <aside class="tip">
+                        <h3>Coach's tip</h3>
+                        <p>Lock your upper arms in place and move only at the elbow. Squeeze hard at the bottom of every pushdown.</p>
+                    </aside>
+                </div>
+
+                <div class="panel" role="tabpanel" id="chest" aria-labelledby="tab-chest" hidden>
+                    <table class="sets">
+                        <thead>
+                            <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Push-ups</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="10/15/20">10</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Dumbbell bench press</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Incline dumbbell fly</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                        </tbody>
+                    </table>
+                    <aside class="tip">
+                        <h3>Coach's tip</h3>
+                        <p>Lower the weight slowly, about two seconds on the way down, and keep your shoulder blades pulled back against the bench.</p>
+                    </aside>
+                </div>
+
+                <div class="panel" role="tabpanel" id="abs" aria-labelledby="tab-abs" hidden>
+                    <table class="sets">
+                        <thead>
+                            <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Plank</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="20s/40s/60s">20s</td><td class="num" data-l="60s/45s/30s">60s</td></tr>
+                            <tr><td>Crunches</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="15/20/25">15</td><td class="num" data-l="60s/45s/30s">60s</td></tr>
+                            <tr><td>Hanging knee raise</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="8/12/15">8</td><td class="num" data-l="60s/45s/30s">60s</td></tr>
+                        </tbody>
+                    </table>
+                    <aside class="tip">
+                        <h3>Coach's tip</h3>
+                        <p>Breathe out as you crunch. In a plank, squeeze your glutes so your lower back stays flat instead of sagging.</p>
+                    </aside>
+                </div>
+
+                <div class="panel" role="tabpanel" id="lats" aria-labelledby="tab-lats" hidden>
+                    <table class="sets">
+                        <thead>
+                            <tr><th>Exercise</th><th>Sets</th><th>Reps</th><th>Rest</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Lat pulldown</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Seated cable row</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="12/10/8">12</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                            <tr><td>Pull-ups, assisted if needed</td><td class="num" data-l="2/3/4">2</td><td class="num" data-l="4/6/8">4</td><td class="num" data-l="90s/75s/60s">90s</td></tr>
+                        </tbody>
+                    </table>
+                    <aside class="tip">
+                        <h3>Coach's tip</h3>
+                        <p>Start every rep by pulling your shoulders down, then drive your elbows toward your hips. You should feel it under your armpits, not in your arms.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">
+            <div>
+                <a class="brand" href="four.html"><img src="images/logo-icon.png" alt=""><span>Core Gym</span></a>
+                <p>Steel &amp; Sweat. Training Villianur since 1998.</p>
+            </div>
+            <div>
+                <h3>Visit</h3>
+                <ul>
+                    <li>No. 8 North Street, Villianur, Pondicherry 607008</li>
+                    <li>Open 5:00am to 9:00pm</li>
+                    <li><a href="tel:+918680954894">+91 86809 54894</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Follow us</h3>
+                <ul class="socials">
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="https://x.com/" target="_blank" rel="noopener">Twitter</a></li>
+                    <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                </ul>
+            </div>
+            <p class="copyright">&copy; 2026 Core Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
